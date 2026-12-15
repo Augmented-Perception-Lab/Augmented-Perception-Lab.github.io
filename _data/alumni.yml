@@ -386,3 +386,23 @@
   image: /assets/people/sarah-yun.jpg
   role: Master's student
   alumni_since: 2026
+
+- name: Ruonan (Nancy) Sun
+  website: https://www.linkedin.com/in/ruonan-sun-388bb22b2/
+  image: /assets/people/ruonan-sun.jpg
+  role: Undergraduate student
+  alumni_since: 2026
+  
+- name: Jeongin Park
+  website: https://zzeongb.github.io/
+  image: /assets/people/jeongin-park.jpg
+  role: Research Intern
+  note: Seoul National University
+  alumni_since: 2026
+  
+- name: Peace Odiase
+  website: https://www.mdphd.pitt.edu/people/peace-odiase
+  image: /assets/people/peace-odiase.jpg
+  role: Research Intern
+  note: University of Pittsburgh, MD-PhD
+  alumni_since: 2026

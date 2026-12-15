@@ -47,6 +47,13 @@
   role: PhD student
   email: shidharr@andrew.cmu.edu 
   note: CMU BME with Sossena Wood
+
+- name: Sruti Srinidhi
+  website: https://www.srutisrinidhi.com/
+  image: /assets/people/sruti-srinidhi.jpg
+  role: PhD student
+  email: ssrinidh@andrew.cmu.edu
+  note: CMU ECE. Advised with Anthony Rowe
  
 - name: Shwetha Rajaram
   website: https://shwetharajaram.github.io/
@@ -54,11 +61,6 @@
   role: Postdoc
   email: srajaram@andrew.cmu.edu
 
-- name: Ruonan (Nancy) Sun
-  website: https://www.linkedin.com/in/ruonan-sun-388bb22b2/
-  image: /assets/people/ruonan-sun.jpg
-  role: Undergraduate student
-  
 - name: Iremsu Bas
   website: https://iremsubas.framer.website/
   image: /assets/people/iremsu-bas.jpg
@@ -68,15 +70,9 @@
   website: https://www.linkedin.com/in/alicelavander/
   image: /assets/people/arisa-okamura.jpg
   role: Undergraduate student
+
+- name: Ryan Zhang
+  website: https://ryanzhang.page/
+  image: /assets/people/ryan-zhang.jpg
+  role: Undergraduate student
   
-- name: Jeongin Park
-  website: https://zzeongb.github.io/
-  image: /assets/people/jeongin-park.jpg
-  role: Research Intern
-  note: Seoul National University
-  
-- name: Peace Odiase
-  website: https://www.mdphd.pitt.edu/people/peace-odiase
-  image: /assets/people/peace-odiase.jpg
-  role: Research Intern
-  note: University of Pittsburgh, MD-PhD
